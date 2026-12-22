@@ -1,5 +1,7 @@
 <script lang="ts">
+  import Icon from '#lib/components/icon.svelte'
   import Seo from '#lib/components/seo.svelte'
+  import SocialLinks from '#lib/components/social-links.svelte'
   import { mailto } from '#lib/mailto.ts'
 
   import JoinForm from './join-form.svelte'
@@ -54,14 +56,17 @@
     <h2 class="h-section">Napiš nám</h2>
     <JoinForm email={data.contacts.email} />
     <!-- eslint-disable svelte/no-navigation-without-resolve -- external links -->
-    <div
-      class="flex flex-col gap-1 border-t border-line pt-4 desk:flex-row desk:flex-wrap desk:items-center desk:gap-x-5 desk:border-zinc-300"
-    >
-      <span class="font-semibold">Radši napřímo?</span>
-      <a href={mailto(data.contacts.email, 'Chci se přidat')} class="link py-2.5">
-        {data.contacts.email}
+    <div class="flex flex-col gap-1 border-t border-line pt-4 desk:border-zinc-300">
+      <h3 class="font-semibold">Nebo nám napiš přímo</h3>
+      <a
+        href={mailto(data.contacts.email, 'Chci se přidat')}
+        class="group flex min-h-11 items-center gap-3"
+      >
+        <Icon name="mail" size={24} />
+        <span class="sr-only">E-mail:</span>
+        <span class="leading-snug underline group-hover:no-underline">{data.contacts.email}</span>
       </a>
-      <a href={data.contacts.instagram} class="link py-2.5">Instagram @o_z_d_m</a>
+      <SocialLinks contacts={data.contacts} />
     </div>
     <!-- eslint-enable svelte/no-navigation-without-resolve -->
   </section>

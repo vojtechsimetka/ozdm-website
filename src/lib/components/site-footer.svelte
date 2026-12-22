@@ -1,7 +1,7 @@
 <script lang="ts">
   import logo from '#lib/assets/logo/ozdm-logo-negativ.svg'
 
-  import BrandIcon, { type BrandName } from './brand-icon.svelte'
+  import SocialLinks from './social-links.svelte'
 
   type Props = {
     contacts: { email: string; instagram: string; facebook: string; address: string[] }
@@ -9,21 +9,6 @@
   }
 
   let { contacts, year }: Props = $props()
-
-  let accounts = $derived<{ name: BrandName; network: string; url: string; account: string }[]>([
-    {
-      name: 'instagram',
-      network: 'Instagram',
-      url: contacts.instagram,
-      account: `@${new URL(contacts.instagram).pathname.split('/')[1]}`,
-    },
-    {
-      name: 'facebook',
-      network: 'Facebook',
-      url: contacts.facebook,
-      account: 'Opavské zastupitelstvo dětí a mládeže',
-    },
-  ])
 </script>
 
 {#snippet heading(text: string)}
@@ -58,13 +43,7 @@
       </div>
       <div class="flex flex-col gap-1 desk:gap-2">
         <div class="hidden desk:block">{@render heading('Sleduj nás')}</div>
-        {#each accounts as { name, network, url, account } (name)}
-          <a href={url} class="group flex min-h-11 items-center gap-3">
-            <BrandIcon {name} />
-            <span class="sr-only">{network}:</span>
-            <span class="leading-snug underline group-hover:no-underline">{account}</span>
-          </a>
-        {/each}
+        <SocialLinks {contacts} />
       </div>
     </div>
     <p class="border-t border-secondary pt-4 text-[13px] text-zinc-300 desk:pt-6 desk:text-sm">
