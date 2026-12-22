@@ -1,0 +1,1 @@
+var e=new URL(`../assets/ozdm-logo.CxsrEG3a.svg`,import.meta.url).href;export{e as t};

@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZDM//ozdm-website//CS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OZDM – zasedání a akce
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19960331T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2020-02-17-zasedani@ozdm.cz
+DTSTAMP:20261222T150744Z
+DTSTART;VALUE=DATE:20200217
+DTEND;VALUE=DATE:20200218
+SUMMARY:Únorové zasedání
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2020-02-17-zasedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-03-26-breznove-zasedani@ozdm.cz
+DTSTAMP:20261222T150744Z
+DTSTART;TZID=Europe/Prague:20260326T080000
+DTEND;TZID=Europe/Prague:20260326T123000
+SUMMARY:Březnové zasedání: Evropa a vše kolem ní
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-03-26-breznove-
+ zasedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-22-debata-kandidatu-na-primatora@ozdm.cz
+DTSTAMP:20261222T150744Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Debata kandidátů na primátora
+LOCATION:Klub Art
+DESCRIPTION:Debata před komunálními volbami pro studenty i veřejnost.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-09-22-debata-ka
+ ndidatu-na-primatora/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-prosincove-zasedani@ozdm.cz
+DTSTAMP:20261222T150744Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[UKÁZKA] Prosincové zasedání: [TÉMA]
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:[TÉMA A HOSTÉ ZASEDÁNÍ]
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-03-prosincov
+ e-zasedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-bazar-knih@ozdm.cz
+DTSTAMP:20261222T150744Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[UKÁZKA] Charitativní bazar knih
+LOCATION:Vánoční trhy\, Dolní náměstí
+DESCRIPTION:Prodáváme knihy na dobrou věc.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-05-bazar-kni
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-maraton-psani-dopisu@ozdm.cz
+DTSTAMP:20261222T150744Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:[UKÁZKA] Maraton psaní dopisů
+LOCATION:[MÍSTO]
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-10-maraton-p
+ sani-dopisu/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-lednove-zasedani@ozdm.cz
+DTSTAMP:20261222T150744Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[UKÁZKA] Lednové zasedání: [TÉMA]
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:[TÉMA A HOSTÉ ZASEDÁNÍ]
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-01-07-lednove-z
+ asedani/
+END:VEVENT
+END:VCALENDAR
