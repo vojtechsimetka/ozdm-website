@@ -69,7 +69,8 @@ Settings → Actions → General → _Read and write permissions_.
 [dokumentace Sveltia CMS](https://sveltiacms.app/en/docs/backends/github). Jeho adresa patří do
 `base_url` v `static/admin/config.yml`.
 
-## Licence písem a znaku
+## Licence písem, znaku a ikon
 
 Bricolage Grotesque a Inter mají licenci SIL OFL (texty jsou v `src/lib/assets/fonts/`). Štít v logu
-vychází ze [znaku Opavy](https://commons.wikimedia.org/wiki/File:Opava_CoA.svg) (volné dílo).
+vychází ze [znaku Opavy](https://commons.wikimedia.org/wiki/File:Opava_CoA.svg) (volné dílo). Ikony sociálních sítí jsou ze
+[Simple Icons](https://simpleicons.org) (CC0).
