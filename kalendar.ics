@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2020-02-17-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;VALUE=DATE:20200217
 DTEND;VALUE=DATE:20200218
 SUMMARY:Únorové zasedání
@@ -35,7 +35,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2020-02-17-zasedani/
 END:VEVENT
 BEGIN:VEVENT
 UID:2025-11-20-listopadove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20251120T080000
 DTEND;TZID=Europe/Prague:20251120T123000
 SUMMARY:[UKÁZKA] Listopadové zasedání: Veřejný prostor
@@ -46,7 +46,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2025-11-20-listopado
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-03-26-breznove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20260326T080000
 DTEND;TZID=Europe/Prague:20260326T123000
 SUMMARY:Březnové zasedání: Evropa a vše kolem ní
@@ -56,7 +56,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-03-26-breznove-
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-04-23-dubnove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20260423T080000
 DTEND;TZID=Europe/Prague:20260423T123000
 SUMMARY:[UKÁZKA] Dubnové zasedání: Duševní zdraví ve škole
@@ -68,7 +68,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-04-23-dubnove-z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-05-21-kvetnove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20260521T080000
 DTEND;TZID=Europe/Prague:20260521T123000
 SUMMARY:[UKÁZKA] Květnové zasedání: Doprava do školy
@@ -79,7 +79,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-05-21-kvetnove-
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-09-22-debata-kandidatu-na-primatora@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:Debata kandidátů na primátora
@@ -90,7 +90,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-09-22-debata-ka
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-15-rijnove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20261015T080000
 DTEND;TZID=Europe/Prague:20261015T123000
 SUMMARY:[UKÁZKA] Říjnové zasedání: Plán na školní rok
@@ -102,7 +102,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-10-15-rijnove-z
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-listopadove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20261112T080000
 DTEND;TZID=Europe/Prague:20261112T123000
 SUMMARY:[UKÁZKA] Listopadové zasedání: Mediální výchova
@@ -113,7 +113,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-11-12-listopado
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-prosincove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20261203T080000
 DTEND;TZID=Europe/Prague:20261203T123000
 SUMMARY:[UKÁZKA] Prosincové zasedání: Dobrovolnictví
@@ -124,7 +124,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-03-prosincov
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-bazar-knih@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20261205T090000
 DTEND;TZID=Europe/Prague:20261205T170000
 SUMMARY:[UKÁZKA] Charitativní bazar knih
@@ -135,7 +135,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-05-bazar-kni
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-maraton-psani-dopisu@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20261210T140000
 DTEND;TZID=Europe/Prague:20261210T180000
 SUMMARY:[UKÁZKA] Maraton psaní dopisů
@@ -147,7 +147,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-10-maraton-p
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-lednove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20270107T080000
 DTEND;TZID=Europe/Prague:20270107T123000
 SUMMARY:[UKÁZKA] Lednové zasedání: Participativní rozpočet
@@ -158,7 +158,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-01-07-lednove-z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-deskovky@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20270122T160000
 DTEND;TZID=Europe/Prague:20270122T200000
 SUMMARY:[UKÁZKA] Večer deskových her
@@ -168,7 +168,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-01-22-deskovky/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-unorove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20270204T080000
 DTEND;TZID=Europe/Prague:20270204T123000
 SUMMARY:[UKÁZKA] Únorové zasedání: Umělá inteligence ve škole
@@ -179,7 +179,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-02-04-unorove-z
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04-breznove-zasedani@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20270304T080000
 DTEND;TZID=Europe/Prague:20270304T123000
 SUMMARY:[UKÁZKA] Březnové zasedání: Klima a město
@@ -190,7 +190,7 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-03-04-breznove-
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-jarni-uklid@ozdm.cz
-DTSTAMP:20261222T152008Z
+DTSTAMP:20261222T152233Z
 DTSTART;TZID=Europe/Prague:20270320T090000
 DTEND;TZID=Europe/Prague:20270320T120000
 SUMMARY:[UKÁZKA] Jarní úklid
