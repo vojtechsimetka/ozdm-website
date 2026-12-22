@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-07-lednove-zasedani@ozdm.cz
-DTSTAMP:20261222T150744Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:[UKÁZKA] Lednové zasedání: [TÉMA]
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20270107T080000
+DTEND;TZID=Europe/Prague:20270107T123000
+SUMMARY:[UKÁZKA] Lednové zasedání: Participativní rozpočet
 LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
-DESCRIPTION:[TÉMA A HOSTÉ ZASEDÁNÍ]
+DESCRIPTION:Jak navrhnout projekt\, o kterém může hlasovat celé město.
 URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-01-07-lednove-z
  asedani/
 END:VEVENT

@@ -1,1 +1,0 @@
-import{B as e,R as t}from"./dphYQLtT.js";import"./DNBfv0sC.js";var n=e(`<span class="inline-block self-center rounded-full border-2 border-dashed border-field bg-white px-2 text-xs leading-normal font-bold tracking-normal text-muted normal-case">Ukázka</span>`);function r(e){var r=n();t(e,r)}export{r as t};

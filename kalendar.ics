@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2020-02-17-zasedani@ozdm.cz
-DTSTAMP:20261222T150744Z
+DTSTAMP:20261222T151516Z
 DTSTART;VALUE=DATE:20200217
 DTEND;VALUE=DATE:20200218
 SUMMARY:Únorové zasedání
@@ -34,8 +34,19 @@ LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
 URL:https://vojtechsimetka.github.io/ozdm-website/akce/2020-02-17-zasedani/
 END:VEVENT
 BEGIN:VEVENT
+UID:2025-11-20-listopadove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20251120T080000
+DTEND;TZID=Europe/Prague:20251120T123000
+SUMMARY:[UKÁZKA] Listopadové zasedání: Veřejný prostor
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:Kde se v Opavě dá jen tak sedět a kde nám to chybí.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2025-11-20-listopado
+ ve-zasedani/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-03-26-breznove-zasedani@ozdm.cz
-DTSTAMP:20261222T150744Z
+DTSTAMP:20261222T151516Z
 DTSTART;TZID=Europe/Prague:20260326T080000
 DTEND;TZID=Europe/Prague:20260326T123000
 SUMMARY:Březnové zasedání: Evropa a vše kolem ní
@@ -44,8 +55,31 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-03-26-breznove-
  zasedani/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-04-23-dubnove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20260423T080000
+DTEND;TZID=Europe/Prague:20260423T123000
+SUMMARY:[UKÁZKA] Dubnové zasedání: Duševní zdraví ve škole
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:Kam se obrátit\, když je toho moc\, a co může udělat tří
+ da.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-04-23-dubnove-z
+ asedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-21-kvetnove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20260521T080000
+DTEND;TZID=Europe/Prague:20260521T123000
+SUMMARY:[UKÁZKA] Květnové zasedání: Doprava do školy
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:Autobusy\, kola a bezpečné přechody očima studentů.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-05-21-kvetnove-
+ zasedani/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-09-22-debata-kandidatu-na-primatora@ozdm.cz
-DTSTAMP:20261222T150744Z
+DTSTAMP:20261222T151516Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:Debata kandidátů na primátora
@@ -55,46 +89,114 @@ URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-09-22-debata-ka
  ndidatu-na-primatora/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-03-prosincove-zasedani@ozdm.cz
-DTSTAMP:20261222T150744Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[UKÁZKA] Prosincové zasedání: [TÉMA]
+UID:2026-10-15-rijnove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20261015T080000
+DTEND;TZID=Europe/Prague:20261015T123000
+SUMMARY:[UKÁZKA] Říjnové zasedání: Plán na školní rok
 LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
-DESCRIPTION:[TÉMA A HOSTÉ ZASEDÁNÍ]
+DESCRIPTION:První zasedání po prázdninách: volba vedení a plán akcí
+ .
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-10-15-rijnove-z
+ asedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-12-listopadove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20261112T080000
+DTEND;TZID=Europe/Prague:20261112T123000
+SUMMARY:[UKÁZKA] Listopadové zasedání: Mediální výchova
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:Jak poznat zavádějící zprávu a co s ní.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-11-12-listopado
+ ve-zasedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-prosincove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20261203T080000
+DTEND;TZID=Europe/Prague:20261203T123000
+SUMMARY:[UKÁZKA] Prosincové zasedání: Dobrovolnictví
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:Kde se dá v Opavě pomáhat a kolik času to zabere.
 URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-03-prosincov
  e-zasedani/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-bazar-knih@ozdm.cz
-DTSTAMP:20261222T150744Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20261205T090000
+DTEND;TZID=Europe/Prague:20261205T170000
 SUMMARY:[UKÁZKA] Charitativní bazar knih
 LOCATION:Vánoční trhy\, Dolní náměstí
-DESCRIPTION:Prodáváme knihy na dobrou věc.
+DESCRIPTION:Prodáváme darované knihy na dobrou věc.
 URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-05-bazar-kni
  h/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-maraton-psani-dopisu@ozdm.cz
-DTSTAMP:20261222T150744Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20261210T140000
+DTEND;TZID=Europe/Prague:20261210T180000
 SUMMARY:[UKÁZKA] Maraton psaní dopisů
-LOCATION:[MÍSTO]
+LOCATION:Středisko volného času\, Jaselská 4
+DESCRIPTION:Píšeme dopisy na podporu lidí\, kterým někdo upírá práv
+ a.
 URL:https://vojtechsimetka.github.io/ozdm-website/akce/2026-12-10-maraton-p
  sani-dopisu/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-lednove-zasedani@ozdm.cz
-DTSTAMP:20261222T150744Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:[UKÁZKA] Lednové zasedání: [TÉMA]
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20270107T080000
+DTEND;TZID=Europe/Prague:20270107T123000
+SUMMARY:[UKÁZKA] Lednové zasedání: Participativní rozpočet
 LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
-DESCRIPTION:[TÉMA A HOSTÉ ZASEDÁNÍ]
+DESCRIPTION:Jak navrhnout projekt\, o kterém může hlasovat celé město.
 URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-01-07-lednove-z
  asedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-deskovky@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20270122T160000
+DTEND;TZID=Europe/Prague:20270122T200000
+SUMMARY:[UKÁZKA] Večer deskových her
+LOCATION:Středisko volného času\, Jaselská 4
+DESCRIPTION:Přijď si zahrát a poznat lidi z OZDM.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-01-22-deskovky/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-unorove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20270204T080000
+DTEND;TZID=Europe/Prague:20270204T123000
+SUMMARY:[UKÁZKA] Únorové zasedání: Umělá inteligence ve škole
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:Kdy pomáhá\, kdy škodí a jaká pravidla dávají smysl.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-02-04-unorove-z
+ asedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-breznove-zasedani@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20270304T080000
+DTEND;TZID=Europe/Prague:20270304T123000
+SUMMARY:[UKÁZKA] Březnové zasedání: Klima a město
+LOCATION:Zasedací místnost rady města\, Hláska\, Horní náměstí 69
+DESCRIPTION:Stromy\, stín a voda: co se dá změnit v našem okolí.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-03-04-breznove-
+ zasedani/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-jarni-uklid@ozdm.cz
+DTSTAMP:20261222T151516Z
+DTSTART;TZID=Europe/Prague:20270320T090000
+DTEND;TZID=Europe/Prague:20270320T120000
+SUMMARY:[UKÁZKA] Jarní úklid
+LOCATION:Městské sady
+DESCRIPTION:Uklidíme kus parku a pak si dáme něco teplého.
+URL:https://vojtechsimetka.github.io/ozdm-website/akce/2027-03-20-jarni-ukl
+ id/
 END:VEVENT
 END:VCALENDAR
