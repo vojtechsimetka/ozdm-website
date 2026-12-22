@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>OZDM mobil – kalendář akcí</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}
+a{color:#1A1A1A}a:hover{color:#C8000F}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1640px; box-sizing: border-box; display: flex; flex-direction: column; background: #FFFFFF; color: #1A1A1A; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5">
+<header style="display: flex; align-items: center; justify-content: space-between; padding: 10px 12px 10px 16px; border-bottom: 1px solid #E4E4E7; background: #FFFFFF"><a href="Mobil-Uvod.dc.html" style="display: flex; align-items: center; min-height: 44px; text-decoration: none"><img src="/_blob/5b2c091e4aad2d00e622373764b6ea4a" alt="Opavské zastupitelstvo dětí a mládeže – úvod" style="height: 44px; width: auto; display: block"></a><a href="Mobil-Menu.dc.html" aria-label="Otevřít menu" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; color: #1A1A1A; text-decoration: none"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></a></header><section style="padding: 24px 20px 28px; display: flex; flex-direction: column; gap: 16px"><h1 style="margin: 0; font-family: 'Bricolage Grotesque', 'Space Grotesk', sans-serif; font-weight: 800; font-size: 36px; line-height: 1.1; letter-spacing: -0.01em">Kalendář akcí</h1><div style="display: flex; gap: 8px; flex-wrap: wrap"><sc-for list="{{ chips }}" as="c" hint-placeholder-count="3"><button type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="min-height: 44px; padding: 8px 16px; border-radius: 999px; font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; border: 2px solid {{ c.border }}; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div><div style="display: flex; align-items: center; justify-content: space-between; padding-top: 4px"><button type="button" onClick="{{ prev }}" aria-label="Předchozí měsíc" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 999px; border: 2px solid #E4E4E7; background: #FFFFFF; color: #1A1A1A; cursor: pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button><p aria-live="polite" style="margin: 0; font-family: 'Bricolage Grotesque', 'Space Grotesk', sans-serif; font-weight: 800; font-size: 22px">{{ monthLabel }}</p><button type="button" onClick="{{ next }}" aria-label="Další měsíc" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 999px; border: 2px solid #E4E4E7; background: #FFFFFF; color: #1A1A1A; cursor: pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button></div><div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; text-align: center; font-size: 13px; font-weight: 700; color: #52525B"><span>Po</span><span>Út</span><span>St</span><span>Čt</span><span>Pá</span><span>So</span><span>Ne</span></div><div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px"><sc-for list="{{ days }}" as="d" hint-placeholder-count="35"><button type="button" onClick="{{ d.pick }}" aria-label="{{ d.aria }}" style="height: 48px; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 12px; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer; border: 2px solid {{ d.border }}; background: {{ d.bg }}; color: {{ d.fg }}; visibility: {{ d.vis }}"><span>{{ d.label }}</span><span style="width: 6px; height: 6px; border-radius: 999px; background: {{ d.dot }}"></span></button></sc-for></div><div style="display: flex; gap: 16px; font-size: 14px; color: #52525B"><span style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 999px; background: #CC0001"></span>Zasedání</span><span style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 999px; background: #1A1A1A"></span>Akce</span></div></section><section style="background: #F5F4F2; padding: 28px 20px 32px; display: flex; flex-direction: column; gap: 14px"><h2 style="margin: 0; font-family: 'Bricolage Grotesque', 'Space Grotesk', sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15">{{ listTitle }}</h2><sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; color: #3F3F46">V tomhle výběru zatím nic není. Zkus jiný měsíc nebo filtr.</p></sc-if><sc-for list="{{ events }}" as="e" hint-placeholder-count="3"><a href="{{ e.href }}" style="display: flex; gap: 14px; align-items: stretch; background: #FFFFFF; border-radius: 16px; padding: 14px; text-decoration: none; color: #1A1A1A"><span style="flex: 0 0 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 12px; box-sizing: border-box; background: #FFFFFF; border: 2px solid {{ e.color }}; color: {{ e.color }}; padding: 4px 0"><span style="font-family: 'Bricolage Grotesque', 'Space Grotesk', sans-serif; font-weight: 800; font-size: 24px; line-height: 1">{{ e.d }}</span><span style="font-size: 12px; font-weight: 700; text-transform: uppercase">{{ e.wd }}</span></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #52525B">{{ e.kind }}</span><span style="font-family: 'Bricolage Grotesque', 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; line-height: 1.2">{{ e.title }}</span><span style="font-size: 14px; color: #3F3F46">{{ e.meta }}</span></span></a></sc-for><a href="#" style="display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; box-sizing: border-box; padding: 10px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 17px; background: #1A1A1A; color: #FFFFFF; border: 2px solid #1A1A1A"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg>Odebírat kalendář v telefonu</a></section><footer style="margin-top: auto; background: #1A1A1A; color: #FFFFFF; padding: 32px 20px 24px; display: flex; flex-direction: column; gap: 20px"><img src="/_blob/3d60e6a824982e59ca0ea24b91d5252e" alt="Opavské zastupitelstvo dětí a mládeže" style="height: 64px; width: auto; align-self: flex-start; display: block"><div style="display: flex; flex-direction: column; gap: 4px; font-size: 16px"><a href="mailto:ozdm@svcopava.cz" style="color: #FFFFFF; padding: 8px 0">ozdm@svcopava.cz</a><span>Středisko volného času Opava</span><span>Jaselská 4, 746 01 Opava</span></div><div style="display: flex; gap: 20px; font-size: 16px"><a href="https://www.instagram.com/o_z_d_m/" style="color: #FFFFFF; padding: 10px 0">Instagram</a><a href="https://www.facebook.com/OpavskeZastupitelstvoDetiaMladeze/" style="color: #FFFFFF; padding: 10px 0">Facebook</a></div><p style="margin: 0; padding-top: 16px; border-top: 1px solid #3F3F46; font-size: 13px; color: #D4D4D8">© 2026 Opavské zastupitelstvo dětí a mládeže</p></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 390, "height": 1640}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { y: 2026, m: 11, sel: null, filter: 'vse' };
+}
+renderVals() {
+const RED = '#CC0001', INK = '#1A1A1A';
+const all = [
+{ y: 2026, m: 11, d: 3, type: 'zasedani', title: 'Zasedání OZDM', meta: '[ČAS] · Hláska, zasedací místnost rady města' },
+{ y: 2026, m: 11, d: 5, type: 'akce', title: 'Charitativní bazar knih', meta: 'Vánoční trhy, Dolní náměstí' },
+{ y: 2026, m: 11, d: 10, type: 'akce', title: 'Maraton psaní dopisů', meta: '[MÍSTO A ČAS]' },
+{ y: 2027, m: 0, d: 7, type: 'zasedani', title: 'Zasedání OZDM', meta: '[ČAS] · Hláska, zasedací místnost rady města' }
+];
+const months = ['Leden', 'Únor', 'Březen', 'Duben', 'Květen', 'Červen', 'Červenec', 'Srpen', 'Září', 'Říjen', 'Listopad', 'Prosinec'];
+const wds = ['ne', 'po', 'út', 'st', 'čt', 'pá', 'so'];
+const s = this.state;
+const inFilter = (e) => s.filter === 'vse' || e.type === s.filter;
+const monthEvents = all.filter((e) => e.y === s.y && e.m === s.m && inFilter(e));
+const offset = (new Date(s.y, s.m, 1).getDay() + 6) % 7;
+const count = new Date(s.y, s.m + 1, 0).getDate();
+const days = [];
+for (let i = 0; i < offset; i++) days.push({ label: '', vis: 'hidden', bg: '#FFFFFF', fg: INK, border: 'transparent', dot: 'transparent', aria: '', pick: () => {} });
+for (let d = 1; d <= count; d++) {
+const ev = monthEvents.filter((e) => e.d === d);
+const on = s.sel === d;
+const dot = ev.length ? (ev[0].type === 'zasedani' ? RED : INK) : 'transparent';
+days.push({ label: String(d), vis: 'visible', bg: on ? INK : (ev.length ? '#FFFFFF' : '#FFFFFF'), fg: on ? '#FFFFFF' : INK,
+border: on ? INK : (ev.length ? '#E4E4E7' : 'transparent'), dot: on && ev.length ? '#FFFFFF' : dot,
+aria: d + '. ' + months[s.m].toLowerCase() + (ev.length ? ', ' + ev.map((e) => e.title).join(', ') : ''),
+pick: () => this.setState({ sel: on ? null : d }) });
+}
+const shown = monthEvents.filter((e) => s.sel === null || e.d === s.sel).map((e) => ({
+d: String(e.d), wd: wds[new Date(e.y, e.m, e.d).getDay()], title: e.title, meta: e.meta,
+kind: e.type === 'zasedani' ? 'Zasedání' : 'Akce', color: e.type === 'zasedani' ? RED : INK, href: 'Mobil-Akce.dc.html' }));
+const chip = (id, label) => { const on = s.filter === id; return { label: label, on: on, bg: on ? INK : '#FFFFFF', fg: on ? '#FFFFFF' : INK, border: on ? INK : '#E4E4E7', pick: () => this.setState({ filter: id, sel: null }) }; };
+const move = (k) => () => { const dt = new Date(s.y, s.m + k, 1); this.setState({ y: dt.getFullYear(), m: dt.getMonth(), sel: null }); };
+return {
+monthLabel: months[s.m] + ' ' + s.y, days: days, events: shown, empty: shown.length === 0,
+listTitle: s.sel === null ? 'Tento měsíc' : s.sel + '. ' + (s.m + 1) + '. ' + s.y,
+chips: [chip('vse', 'Vše'), chip('zasedani', 'Zasedání'), chip('akce', 'Akce')], prev: move(-1), next: move(1)
+};
+}
+}
+</script>
+</body>
+</html>

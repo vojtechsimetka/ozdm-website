@@ -1,0 +1,39 @@
+{
+  "sample": true,
+  "event": "2026-03-26-breznove-zasedani",
+  "published": true,
+  "chairedBy": "[JMÉNO]",
+  "recordedBy": "[JMÉNO]",
+  "points": [
+    {
+      "title": "[NÁZEV BODU]",
+      "text": "[DVĚ AŽ TŘI VĚTY: CO ZAZNĚLO A K ČEMU JSME DOŠLI]"
+    },
+    {
+      "title": "[NÁZEV BODU]",
+      "text": "[DVĚ AŽ TŘI VĚTY: CO ZAZNĚLO A K ČEMU JSME DOŠLI]"
+    },
+    {
+      "title": "[NÁZEV BODU]",
+      "text": "[DVĚ AŽ TŘI VĚTY: CO ZAZNĚLO A K ČEMU JSME DOŠLI]"
+    }
+  ],
+  "resolutions": [
+    {
+      "text": "[USNESENÍ]"
+    },
+    {
+      "text": "[USNESENÍ]"
+    }
+  ],
+  "tasks": [
+    {
+      "what": "[ÚKOL]",
+      "who": "[KDO]"
+    },
+    {
+      "what": "[ÚKOL]",
+      "who": "[KDO]"
+    }
+  ]
+}

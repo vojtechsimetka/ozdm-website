@@ -1,0 +1,13 @@
+{
+  "sample": true,
+  "kind": "zasedani",
+  "title": "Prosincové zasedání: [TÉMA]",
+  "start": "2026-12-03T08:00",
+  "timeUnknown": true,
+  "place": "Zasedací místnost rady města, Hláska, Horní náměstí 69",
+  "audience": "Členové OZDM a každý od 13 do 26 let, kdo se chce přijít podívat",
+  "summary": "[TÉMA A HOSTÉ ZASEDÁNÍ]",
+  "program": ["[BOD PROGRAMU]", "[BOD PROGRAMU]", "[BOD PROGRAMU]"],
+  "guests": "[JMÉNA HOSTŮ A JEDNA VĚTA O KAŽDÉM]",
+  "directions": "Vchod z Horního náměstí. [UPŘESNIT, KUDY DO ZASEDAČKY]"
+}

@@ -1,0 +1,59 @@
+name: Deploy production
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Nightly, so that past events disappear from the prerendered pages too
+    - cron: '15 1 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-prod
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  # The one switch for moving to an own domain: set the repository variable SITE_URL
+  # (Settings → Secrets and variables → Actions → Variables), e.g. https://ozdm.cz
+  SITE_URL: ${{ vars.SITE_URL || 'https://vojtechsimetka.github.io/ozdm-website' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+        name: Install pnpm
+        with:
+          run_install: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: 'pnpm'
+
+      - name: Install Dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Split the site URL into origin and base path
+        run: |
+          url="${SITE_URL%/}"
+          origin="$(echo "$url" | cut -d/ -f1-3)"
+          echo "VITE_SITE_ORIGIN=$origin" >> "$GITHUB_ENV"
+          echo "VITE_BASE_URL=${url#"$origin"}" >> "$GITHUB_ENV"
+
+      - name: Build
+        run: pnpm build
+
+      # Publish the production build to the root of the gh-pages branch, which
+      # GitHub Pages serves. The per-PR preview directories (pr-*) are left untouched.
+      - name: Deploy to gh-pages root
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: build
+          clean-exclude: pr-*

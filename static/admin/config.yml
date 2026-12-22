@@ -1,0 +1,287 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms@5/schema/sveltia-cms.json
+#
+# Redakční rozhraní (Sveltia CMS). Pole musí odpovídat schématům v src/lib/content-schema.ts,
+# hlídá to test src/lib/content-schema.test.ts.
+
+backend:
+  name: github
+  repo: vojtechsimetka/ozdm-website
+  branch: main
+  # Přihlášení tlačítkem místo osobního tokenu: adresa autentizátoru, viz README
+  # base_url: https://…
+
+app_title: Administrace OZDM
+site_url: https://vojtechsimetka.github.io/ozdm-website
+
+media_folder: static/uploads
+public_folder: /uploads
+media_libraries:
+  default:
+    config:
+      max_file_size: 20000000
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1920
+          height: 1920
+
+slug:
+  clean_accents: true
+
+output:
+  omit_empty_optional_fields: true
+
+collections:
+  - name: events
+    label: Akce a zasedání
+    label_singular: Akce nebo zasedání
+    icon: event
+    folder: src/content/events
+    create: true
+    format: json
+    extension: json
+    slug: "{{start | date('YYYY-MM-DD')}}-{{slug}}"
+    summary: "{{start | date('D. M. YYYY')}} – {{title}}"
+    sortable_fields:
+      fields: [start, title]
+      default: { field: start, direction: descending }
+    fields:
+      - name: kind
+        label: Druh
+        widget: select
+        options:
+          - { label: Zasedání, value: zasedani }
+          - { label: Akce, value: akce }
+        default: zasedani
+      - name: title
+        label: Název
+        widget: string
+        hint: 'U zasedání ve tvaru „Březnové zasedání: Evropa a vše kolem ní“. Část za dvojtečkou je téma.'
+      - { name: start, label: Začátek, widget: datetime, format: 'YYYY-MM-DDTHH:mm' }
+      - name: end
+        label: Konec
+        widget: datetime
+        format: 'YYYY-MM-DDTHH:mm'
+        required: false
+      - name: timeUnknown
+        label: Čas ještě neznáme
+        widget: boolean
+        required: false
+        default: false
+        hint: Na webu se místo času ukáže „čas upřesníme“.
+      - name: dateLabel
+        label: Přibližné datum
+        widget: string
+        required: false
+        hint: Jen u starých akcí bez přesného dne, např. „Prosinec 2025“. Akce pak není v kalendáři.
+      - name: place
+        label: Místo
+        widget: string
+        default: Zasedací místnost rady města, Hláska, Horní náměstí 69
+      - name: audience
+        label: Pro koho
+        widget: string
+        required: false
+        default: Členové OZDM a každý od 13 do 26 let, kdo se chce přijít podívat
+      - name: summary
+        label: Jedna věta o akci
+        widget: string
+        required: false
+        hint: U zasedání téma a hosté. Ukáže se na úvodní stránce.
+      - name: program
+        label: Program
+        label_singular: Bod programu
+        widget: list
+        required: false
+        field: { name: item, label: Bod programu, widget: string }
+      - { name: guests, label: Hosté, widget: text, required: false }
+      - { name: directions, label: Jak se k nám dostaneš, widget: text, required: false }
+      - &sample
+        name: sample
+        label: Ukázkový obsah
+        widget: boolean
+        required: false
+        default: false
+        hint: Na webu dostane štítek „Ukázka“. U skutečného obsahu nech vypnuté.
+
+  - name: news
+    label: Co se dělo
+    label_singular: Reportáž
+    icon: newspaper
+    folder: src/content/news
+    create: true
+    format: json
+    extension: json
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    summary: "{{date | date('D. M. YYYY')}} – {{title}}"
+    sortable_fields:
+      fields: [date, title]
+      default: { field: date, direction: descending }
+    fields:
+      - { name: title, label: Nadpis, widget: string }
+      - { name: date, label: Datum, widget: datetime, type: date, format: YYYY-MM-DD }
+      - name: dateLabel
+        label: Přibližné datum
+        widget: string
+        required: false
+        hint: Když neznáš přesný den, např. „Prosinec 2025“.
+      - name: summary
+        label: Shrnutí
+        widget: text
+        hint: Dvě až tři věty. Ukážou se v seznamu i na úvodní stránce.
+      - { name: body, label: Celý text, widget: markdown, required: false }
+      - name: photos
+        label: Fotky
+        label_singular: Fotka
+        widget: list
+        required: false
+        hint: 4–6 fotek. První se ukáže v seznamu. Zmenší se samy.
+        fields:
+          - { name: src, label: Fotka, widget: image }
+          - { name: alt, label: Popis fotky, widget: string, hint: Co je na fotce vidět. }
+      - name: event
+        label: Ke které akci patří
+        widget: relation
+        required: false
+        collection: events
+        value_field: '{{slug}}'
+        display_fields: ['{{title}} ({{start}})']
+        search_fields: [title]
+      - *sample
+
+  - name: minutes
+    label: Zápisy
+    label_singular: Zápis
+    icon: description
+    folder: src/content/minutes
+    create: true
+    format: json
+    extension: json
+    identifier_field: event
+    slug: '{{event}}'
+    summary: '{{event}}'
+    # Koncept → ke schválení → zveřejnění
+    publish_mode: editorial_workflow
+    fields:
+      - name: event
+        label: Zasedání
+        widget: relation
+        collection: events
+        value_field: '{{slug}}'
+        display_fields: ['{{title}} ({{start}})']
+        search_fields: [title]
+        filters:
+          - { field: kind, values: [zasedani] }
+        hint: Datum a místo se doplní ze zasedání v kalendáři.
+      - name: published
+        label: Zveřejnit na webu
+        widget: boolean
+        default: true
+        hint: Vypnutý zápis se na webu neukáže ani po schválení.
+      - { name: chairedBy, label: Zasedání vedl/a, widget: string, required: false }
+      - { name: recordedBy, label: Zapsal/a, widget: string, required: false }
+      - name: attendeeCount
+        label: Počet přítomných členů
+        widget: number
+        value_type: int
+        min: 0
+        required: false
+        hint: Jen počet. Jména přítomných do veřejného zápisu nepiš.
+      - name: guestCount
+        label: Počet hostů
+        widget: number
+        value_type: int
+        min: 0
+        required: false
+      - name: points
+        label: Body programu
+        label_singular: Bod
+        widget: list
+        required: false
+        hint: Aspoň jeden bod je povinný (kromě starých zápisů v PDF).
+        fields:
+          - { name: title, label: Název bodu, widget: string }
+          - { name: text, label: Co zaznělo a k čemu jsme došli, widget: text }
+      - name: resolutions
+        label: Na čem jsme se shodli
+        label_singular: Usnesení
+        widget: list
+        required: false
+        fields:
+          - { name: text, label: Usnesení, widget: text }
+          - { name: votesFor, label: Pro, widget: number, value_type: int, min: 0, required: false }
+          - name: votesAgainst
+            label: Proti
+            widget: number
+            value_type: int
+            min: 0
+            required: false
+          - name: abstained
+            label: Zdrželo se
+            widget: number
+            value_type: int
+            min: 0
+            required: false
+      - name: tasks
+        label: Úkoly
+        label_singular: Úkol
+        widget: list
+        required: false
+        fields:
+          - { name: what, label: Co, widget: string }
+          - { name: who, label: Kdo, widget: string, hint: Křestní jméno nebo funkce. }
+          - name: due
+            label: Do kdy
+            widget: datetime
+            type: date
+            format: YYYY-MM-DD
+            required: false
+      - name: attachments
+        label: Přílohy
+        label_singular: Příloha
+        widget: list
+        required: false
+        fields:
+          - { name: label, label: Název, widget: string }
+          - { name: file, label: Soubor, widget: file }
+      - name: legacyPdf
+        label: Starý zápis v PDF
+        widget: file
+        required: false
+        hint: Jen pro zápisy z doby před tímto webem. V seznamu pak vede odkaz rovnou na PDF.
+      - *sample
+
+singletons:
+  - name: settings
+    label: Nastavení webu
+    icon: settings
+    file: src/content/settings.json
+    format: json
+    fields:
+      - { name: email, label: E-mail, widget: string }
+      - { name: instagram, label: Adresa Instagramu, widget: string }
+      - { name: facebook, label: Adresa Facebooku, widget: string }
+      - name: address
+        label: Adresa
+        label_singular: Řádek adresy
+        widget: list
+        field: { name: line, label: Řádek, widget: string }
+      - name: people
+        label: Kdo nás vede
+        label_singular: Člověk
+        widget: list
+        required: false
+        fields:
+          - { name: name, label: Jméno, widget: string }
+          - { name: role, label: Funkce, widget: string }
+          - { name: photo, label: Portrét, widget: image, required: false }
+      - name: timeline
+        label: Časová osa „Odkud jdeme“
+        label_singular: Rok
+        widget: list
+        required: false
+        fields:
+          - { name: year, label: Rok, widget: number, value_type: int }
+          - { name: text, label: Co se stalo, widget: text }

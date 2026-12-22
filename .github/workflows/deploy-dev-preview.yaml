@@ -1,0 +1,60 @@
+name: Deploy dev PR previews
+
+on:
+  pull_request:
+    types:
+      - opened
+      - reopened
+      - synchronize
+      - closed
+
+concurrency: preview-${{ github.ref }}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  SITE_URL: ${{ vars.SITE_URL || 'https://vojtechsimetka.github.io/ozdm-website' }}
+
+jobs:
+  deploy-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+        if: github.event.action != 'closed'
+        name: Install pnpm
+        with:
+          run_install: false
+
+      - name: Set up Node.js
+        if: github.event.action != 'closed'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: 'pnpm'
+
+      - name: Install Dependencies
+        if: github.event.action != 'closed'
+        run: pnpm install --frozen-lockfile
+
+      - name: Split the site URL into origin and base path
+        run: |
+          url="${SITE_URL%/}"
+          origin="$(echo "$url" | cut -d/ -f1-3)"
+          echo "PAGES_BASE_URL=${url#*://}" >> "$GITHUB_ENV"
+          echo "VITE_SITE_ORIGIN=$origin" >> "$GITHUB_ENV"
+          echo "VITE_BASE_URL=${url#"$origin"}/pr-${{ github.event.number }}" >> "$GITHUB_ENV"
+
+      - name: Build
+        if: github.event.action != 'closed'
+        run: pnpm build
+
+      - name: Deploy PR preview
+        uses: rossjrw/pr-preview-action@v1
+        with:
+          source-dir: ./build
+          umbrella-dir: /
+          pages-base-url: ${{ env.PAGES_BASE_URL }}

@@ -1,0 +1,186 @@
+@import 'tailwindcss';
+
+/* Font files go through Vite (relative URLs): hashed names, right base path everywhere. */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('./lib/assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('./lib/assets/fonts/bricolage-grotesque-latin-ext-opsz-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB,
+    U+20AD-20C4;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./lib/assets/fonts/inter-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('./lib/assets/fonts/inter-latin-ext-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB,
+    U+20AD-20C4;
+}
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+
+  /* The desktop designs take over here */
+  --breakpoint-desk: 900px;
+
+  /* Red is an accent only: never a filled surface */
+  --color-accent: #cc0001;
+  --color-ink: #1a1a1a;
+  --color-soft: #f5f4f2;
+  --color-line: #e4e4e7;
+  --color-field: #a1a1aa;
+  --color-secondary: #3f3f46;
+  --color-muted: #52525b;
+  --color-gold: #f6be2c;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-base text-ink antialiased desk:text-[17px] desk:leading-normal;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+
+  footer :focus-visible {
+    outline-color: white;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Utilities, so that they work with variants (`desk:wrap`) and in `@apply` */
+@utility wrap {
+  @apply mx-auto w-full max-w-[1200px] px-5 desk:px-6;
+}
+
+@utility link {
+  @apply underline hover:text-accent;
+}
+
+@layer components {
+  .h-page {
+    @apply font-display text-4xl leading-[1.1] font-extrabold tracking-[-0.01em] text-balance desk:text-[clamp(36px,5vw,56px)] desk:leading-[1.05] desk:tracking-[-0.02em];
+  }
+
+  .h-section {
+    @apply font-display text-[26px] leading-[1.15] font-extrabold desk:text-[32px];
+  }
+
+  .h-home {
+    @apply font-display text-[26px] leading-[1.15] font-extrabold desk:text-[clamp(32px,4vw,48px)] desk:leading-[1.1] desk:tracking-[-0.01em];
+  }
+
+  .eyebrow {
+    @apply text-[13px] font-bold tracking-[0.08em] text-accent uppercase;
+  }
+
+  .tag {
+    @apply inline-block self-start rounded-full border-2 bg-white px-2.5 py-1 text-xs leading-normal font-bold tracking-[0.06em] uppercase desk:px-3 desk:text-[13px];
+  }
+
+  .btn {
+    @apply flex min-h-12 items-center justify-center gap-2 rounded-full border-2 border-ink px-5 py-2.5 text-center text-[17px] font-bold no-underline desk:inline-flex desk:px-6;
+  }
+
+  .btn-primary {
+    @apply bg-ink text-white hover:bg-secondary;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-ink hover:bg-soft;
+  }
+
+  .chip {
+    @apply flex min-h-11 items-center rounded-full border-2 px-4 py-2 text-[15px] font-bold desk:px-[18px] desk:text-base;
+  }
+
+  .field {
+    @apply rounded-xl border-2 border-field bg-white px-3.5 text-ink;
+  }
+
+  /* Markdown written in the CMS */
+  .prose {
+    @apply flex flex-col gap-4 text-secondary;
+
+    a {
+      @apply link text-ink;
+    }
+
+    h2,
+    h3 {
+      @apply pt-2 font-display text-[22px] leading-[1.2] font-bold text-ink;
+    }
+
+    ul {
+      @apply list-disc pl-5.5;
+    }
+
+    ol {
+      @apply list-decimal pl-5.5;
+    }
+
+    img {
+      @apply rounded-2xl;
+    }
+  }
+}
+
+@media print {
+  @page {
+    margin: 18mm;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+}
