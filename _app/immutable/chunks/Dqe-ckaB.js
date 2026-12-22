@@ -1,1 +1,0 @@
-import{o as e}from"./dphYQLtT.js";import"./BnYgS8Ct.js";function t(t){return/^https?:\/\//.test(t)?t:e(t.slice(1))}export{t};

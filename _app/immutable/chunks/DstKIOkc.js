@@ -1,0 +1,1 @@
+import{o as e}from"./JYKp31sM.js";import"./DUIRUSaF.js";function t(t){return/^https?:\/\//.test(t)?t:e(t.slice(1))}export{t};

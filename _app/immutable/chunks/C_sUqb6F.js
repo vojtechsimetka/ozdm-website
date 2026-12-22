@@ -1,0 +1,1 @@
+import{M as e,Q as t,ot as n,st as r}from"./JYKp31sM.js";import{a as i}from"./damxvD-O.js";function a(a){let o=r(void 0);return e(()=>{let e=()=>n(o,i(),!0);e();let t=setInterval(e,6e4);return()=>clearInterval(t)}),{get current(){return t(o)??a()}}}export{a as t};
