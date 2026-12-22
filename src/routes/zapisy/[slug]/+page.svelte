@@ -5,6 +5,7 @@
   import BackLink from '#lib/components/back-link.svelte'
   import Icon from '#lib/components/icon.svelte'
   import SampleBadge from '#lib/components/sample-badge.svelte'
+  import SampleNote from '#lib/components/sample-note.svelte'
   import Seo from '#lib/components/seo.svelte'
   import { formatDate } from '#lib/dates.ts'
   import { formatEventDate, formatEventTime, meetingTopic } from '#lib/events.ts'
@@ -31,7 +32,11 @@
   const SECTION = 'flex flex-col px-5 py-7 desk:p-0 print:p-0'
 </script>
 
-<Seo title="Zápis: {topic}" description="Zápis ze zasedání OZDM {date}: {topic}." />
+<Seo
+  sample={record.sample}
+  title="Zápis: {topic}"
+  description="Zápis ze zasedání OZDM {date}: {topic}."
+/>
 
 <div class="flex flex-col desk:wrap desk:gap-5 desk:pt-8 desk:pb-16 print:p-0">
   <img src={logo} alt="" class="mb-6 hidden h-20 w-auto self-start print:block" />
@@ -47,6 +52,7 @@
         {#if record.sample}<SampleBadge />{/if}
       </div>
       <h1 class="h-page wrap-break-word print:text-3xl">{topic}</h1>
+      {#if record.sample}<SampleNote />{/if}
     </div>
 
     <aside

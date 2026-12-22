@@ -1,7 +1,6 @@
 <script lang="ts">
   import { resolve } from '$app/paths'
 
-  import Facts from '#lib/components/facts.svelte'
   import Icon, { type IconName } from '#lib/components/icon.svelte'
   import NewsCard from '#lib/components/news-card.svelte'
   import NextMeetingCard from '#lib/components/next-meeting-card.svelte'
@@ -112,8 +111,8 @@
 </nav>
 
 <section class="wrap hidden grid-cols-2 gap-12 py-[72px] desk:grid">
+  <h2 class="h-home">Kdo jsme</h2>
   <div class="flex flex-col gap-5">
-    <h2 class="h-home">Kdo jsme</h2>
     <p class="text-[19px] text-secondary">
       OZDM je apolitické sdružení mladých lidí, které funguje od roku 2000 a od roku 2013 patří pod
       Středisko volného času Opava. Učíme se tu vystupovat, argumentovat a starat se o město, ve
@@ -123,7 +122,6 @@
       Členy jsou zástupci školních parlamentů i lidé, kteří přišli sami za sebe.
     </p>
   </div>
-  <Facts />
 </section>
 
 <section id="co-delame" class="bg-soft">

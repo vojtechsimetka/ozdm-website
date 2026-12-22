@@ -1,0 +1,39 @@
+{
+  "sample": true,
+  "event": "2025-11-20-listopadove-zasedani",
+  "published": true,
+  "chairedBy": "Adéla Vzorová",
+  "recordedBy": "Klára Příkladná",
+  "attendeeCount": 19,
+  "guestCount": 1,
+  "points": [
+    {
+      "title": "Mapa míst, kam chodíme",
+      "text": "Každý označil na mapě tři místa, kde tráví čas po škole. Nejčastěji to byly parky a okolí nádraží. Chybí hlavně místa, kde se dá sedět, když prší."
+    },
+    {
+      "title": "Co by veřejnému prostoru pomohlo",
+      "text": "S hostkou jsme prošli příklady z jiných měst. Nejvíc se nám líbily mobilní lavičky, které jde vyzkoušet jen na jednu sezónu."
+    }
+  ],
+  "resolutions": [
+    {
+      "text": "Připravíme seznam pěti míst, kde by pomohly nové lavičky.",
+      "votesFor": 17,
+      "votesAgainst": 0,
+      "abstained": 2
+    }
+  ],
+  "tasks": [
+    {
+      "what": "Vyfotit vybraná místa",
+      "who": "Klára",
+      "due": "2025-12-05"
+    },
+    {
+      "what": "Sepsat seznam a poslat ho ostatním",
+      "who": "Jan",
+      "due": "2025-12-12"
+    }
+  ]
+}

@@ -3,10 +3,14 @@
 
   import ogImage from '#lib/assets/og.png'
 
-  let { title, description }: { title?: string; description: string } = $props()
+  type Props = { title?: string; description: string; sample?: boolean }
+
+  let { title, description: text, sample = false }: Props = $props()
 
   const SITE = 'Opavské zastupitelstvo dětí a mládeže'
   let fullTitle = $derived(title === undefined ? `OZDM – ${SITE}` : `${title} – OZDM`)
+  // Shared links and search results show only this, so it has to carry the warning too
+  let description = $derived(sample ? `Ukázková data. ${text}` : text)
   let url = $derived(page.url.origin + page.url.pathname)
 </script>
 

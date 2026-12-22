@@ -1,0 +1,13 @@
+{
+  "sample": true,
+  "kind": "zasedani",
+  "title": "Únorové zasedání: Umělá inteligence ve škole",
+  "start": "2027-02-04T08:00",
+  "end": "2027-02-04T12:30",
+  "place": "Zasedací místnost rady města, Hláska, Horní náměstí 69",
+  "audience": "Členové OZDM a každý od 13 do 26 let, kdo se chce přijít podívat",
+  "summary": "Kdy pomáhá, kdy škodí a jaká pravidla dávají smysl.",
+  "program": ["Jak ji používáme my", "Debata: zakázat, nebo naučit?", "Návrh pravidel pro školy"],
+  "guests": "Učitel informatiky.",
+  "directions": "Vchod je z Horního náměstí. Sraz je deset minut před začátkem dole u dveří."
+}

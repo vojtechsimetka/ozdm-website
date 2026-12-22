@@ -3,7 +3,10 @@
   "kind": "akce",
   "title": "Charitativní bazar knih",
   "start": "2026-12-05T09:00",
-  "timeUnknown": true,
+  "end": "2026-12-05T17:00",
   "place": "Vánoční trhy, Dolní náměstí",
-  "summary": "Prodáváme knihy na dobrou věc."
+  "audience": "Všichni, kdo mají rádi knihy",
+  "summary": "Prodáváme darované knihy na dobrou věc.",
+  "program": ["Příprava stánku", "Prodej knih", "Úklid a počítání výtěžku"],
+  "directions": "Přesné místo srazu pošleme přihlášeným den předem."
 }

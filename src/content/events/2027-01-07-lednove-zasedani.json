@@ -1,13 +1,17 @@
 {
   "sample": true,
   "kind": "zasedani",
-  "title": "Lednové zasedání: [TÉMA]",
+  "title": "Lednové zasedání: Participativní rozpočet",
   "start": "2027-01-07T08:00",
-  "timeUnknown": true,
+  "end": "2027-01-07T12:30",
   "place": "Zasedací místnost rady města, Hláska, Horní náměstí 69",
   "audience": "Členové OZDM a každý od 13 do 26 let, kdo se chce přijít podívat",
-  "summary": "[TÉMA A HOSTÉ ZASEDÁNÍ]",
-  "program": ["[BOD PROGRAMU]", "[BOD PROGRAMU]", "[BOD PROGRAMU]"],
-  "guests": "[JMÉNA HOSTŮ A JEDNA VĚTA O KAŽDÉM]",
-  "directions": "Vchod z Horního náměstí. [UPŘESNIT, KUDY DO ZASEDAČKY]"
+  "summary": "Jak navrhnout projekt, o kterém může hlasovat celé město.",
+  "program": [
+    "Jak participativní rozpočet funguje",
+    "Práce ve skupinách: vymysli projekt",
+    "Hlasování o nejlepším nápadu"
+  ],
+  "guests": "Člověk, který má zkušenost s podáním vlastního projektu.",
+  "directions": "Vchod je z Horního náměstí. Sraz je deset minut před začátkem dole u dveří."
 }

@@ -1,0 +1,16 @@
+{
+  "sample": true,
+  "kind": "zasedani",
+  "title": "Listopadové zasedání: Mediální výchova",
+  "start": "2026-11-12T08:00",
+  "end": "2026-11-12T12:30",
+  "place": "Zasedací místnost rady města, Hláska, Horní náměstí 69",
+  "audience": "Členové OZDM a každý od 13 do 26 let, kdo se chce přijít podívat",
+  "summary": "Jak poznat zavádějící zprávu a co s ní.",
+  "program": [
+    "Kvíz: pravda, nebo výmysl?",
+    "Workshop o ověřování zdrojů",
+    "Příprava prosincových akcí"
+  ],
+  "guests": "Lektor mediální výchovy."
+}

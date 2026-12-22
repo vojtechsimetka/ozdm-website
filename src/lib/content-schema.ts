@@ -104,7 +104,14 @@ export const settingsSchema = z.object({
   facebook: z.url(),
   address: z.array(z.string()),
   people: z
-    .array(z.object({ name: z.string(), role: z.string(), photo: file.optional() }))
+    .array(
+      z.object({
+        sample: z.boolean().optional(),
+        name: z.string(),
+        role: z.string(),
+        photo: file.optional(),
+      }),
+    )
     .default([]),
   timeline: z.array(z.object({ year: z.number().int(), text: z.string() })).default([]),
 })

@@ -1,0 +1,43 @@
+{
+  "sample": true,
+  "event": "2026-11-12-listopadove-zasedani",
+  "published": true,
+  "chairedBy": "Adéla Vzorová",
+  "recordedBy": "Klára Příkladná",
+  "attendeeCount": 22,
+  "guestCount": 1,
+  "points": [
+    {
+      "title": "Kvíz: pravda, nebo výmysl?",
+      "text": "Z deseti zpráv jsme jich správně určili v průměru šest. Nejvíc nás zmátly skutečné fotky s vymyšleným popiskem."
+    },
+    {
+      "title": "Workshop o ověřování zdrojů",
+      "text": "Zkoušeli jsme dohledat původ fotky a prvního autora zprávy. Pomáhá zpomalit a najít druhý nezávislý zdroj."
+    },
+    {
+      "title": "Prosincové akce",
+      "text": "Rozdělili jsme si přípravu bazaru knih a maratonu psaní dopisů."
+    }
+  ],
+  "resolutions": [
+    {
+      "text": "Kvíz nabídneme školám jako hodinovou aktivitu.",
+      "votesFor": 19,
+      "votesAgainst": 0,
+      "abstained": 3
+    }
+  ],
+  "tasks": [
+    {
+      "what": "Upravit kvíz pro základní školy",
+      "who": "Adéla",
+      "due": "2026-12-01"
+    },
+    {
+      "what": "Domluvit sběr knih na školách",
+      "who": "Jan",
+      "due": "2026-11-27"
+    }
+  ]
+}

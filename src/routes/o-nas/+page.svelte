@@ -1,7 +1,7 @@
 <script lang="ts">
   import { resolve } from '$app/paths'
 
-  import Facts from '#lib/components/facts.svelte'
+  import SampleBadge from '#lib/components/sample-badge.svelte'
   import Seo from '#lib/components/seo.svelte'
   import { uploadUrl } from '#lib/uploads.ts'
 
@@ -13,15 +13,14 @@
   description="OZDM je apolitické sdružení mladých Opavanů od 13 do 26 let. Přečti si, jak fungujeme, odkud jdeme a kdo nás vede."
 />
 
-<section class="wrap grid items-center gap-5 pt-6 pb-7 desk:grid-cols-2 desk:gap-12 desk:py-14">
-  <div class="flex flex-col gap-3.5 desk:gap-5">
+<section class="wrap pt-6 pb-7 desk:py-14">
+  <div class="flex max-w-[860px] flex-col gap-3.5 desk:gap-5">
     <h1 class="h-page">O nás</h1>
     <p class="text-[17px] text-secondary desk:text-xl">
-      OZDM je apolitické sdružení mladých Opavanů. Učíme se tu vystupovat, argumentovat a starat se
-      o město, ve kterém žijeme.
+      OZDM je apolitické sdružení mladých Opavanů od 13 do 26 let. Zhruba jednou měsíčně zasedáme na
+      Hlásce. Učíme se tu vystupovat, argumentovat a starat se o město, ve kterém žijeme.
     </p>
   </div>
-  <Facts />
 </section>
 
 <section class="bg-soft">
@@ -63,7 +62,7 @@
     {#if data.people.length > 0}
       <h2 class="h-section">Kdo nás vede</h2>
       <ul class="grid gap-4 desk:grid-cols-2 desk:gap-6">
-        {#each data.people as { name, role, photo } (role)}
+        {#each data.people as { name, role, photo, sample } (role)}
           <li class="flex items-center gap-3.5 desk:gap-4">
             {#if photo}
               <img
@@ -81,6 +80,9 @@
             <div class="flex flex-col">
               <span class="font-bold desk:text-[19px]">{name}</span>
               <span class="text-sm text-muted desk:text-[15px]">{role}</span>
+              {#if sample}
+                <span class="pt-1"><SampleBadge /></span>
+              {/if}
             </div>
           </li>
         {/each}

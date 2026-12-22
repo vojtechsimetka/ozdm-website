@@ -4,6 +4,7 @@
   import BackLink from '#lib/components/back-link.svelte'
   import Placeholder from '#lib/components/placeholder.svelte'
   import SampleBadge from '#lib/components/sample-badge.svelte'
+  import SampleNote from '#lib/components/sample-note.svelte'
   import Seo from '#lib/components/seo.svelte'
   import { formatDate } from '#lib/dates.ts'
   import { uploadUrl } from '#lib/uploads.ts'
@@ -14,7 +15,7 @@
   let [cover, ...gallery] = $derived(post.photos)
 </script>
 
-<Seo title={post.title} description={post.summary} />
+<Seo sample={post.sample} title={post.title} description={post.summary} />
 
 <article class="wrap flex flex-col gap-3.5 pt-3 pb-8 desk:gap-5 desk:pt-8 desk:pb-16">
   <BackLink path="co-se-delo/" label="Co se dělo" />
@@ -24,6 +25,7 @@
       {#if post.sample}<SampleBadge />{/if}
     </p>
     <h1 class="h-page">{post.title}</h1>
+    {#if post.sample}<SampleNote />{/if}
   </div>
   <div class="flex max-w-[860px] flex-col gap-5 desk:gap-8 desk:pt-3">
     {#if cover}

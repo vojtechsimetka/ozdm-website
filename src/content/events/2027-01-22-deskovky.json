@@ -1,0 +1,12 @@
+{
+  "sample": true,
+  "kind": "akce",
+  "title": "Večer deskových her",
+  "start": "2027-01-22T16:00",
+  "end": "2027-01-22T20:00",
+  "place": "Středisko volného času, Jaselská 4",
+  "audience": "Každý od 13 do 26 let",
+  "summary": "Přijď si zahrát a poznat lidi z OZDM.",
+  "program": ["Seznámení", "Hry ve skupinách", "Turnaj pro zájemce"],
+  "directions": "Přesné místo srazu pošleme přihlášeným den předem."
+}

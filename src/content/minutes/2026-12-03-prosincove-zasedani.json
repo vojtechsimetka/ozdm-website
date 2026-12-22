@@ -1,0 +1,43 @@
+{
+  "sample": true,
+  "event": "2026-12-03-prosincove-zasedani",
+  "published": true,
+  "chairedBy": "Adéla Vzorová",
+  "recordedBy": "Jan Ukázkový",
+  "attendeeCount": 25,
+  "guestCount": 3,
+  "points": [
+    {
+      "title": "Zkušenosti dobrovolníků",
+      "text": "Dva studenti popsali, jak pomáhají v útulku a při doučování. Oběma to zabere asi dvě hodiny týdně."
+    },
+    {
+      "title": "Jak začít",
+      "text": "Koordinátorka doporučila přijít se nejdřív podívat a teprve pak slíbit pravidelnou pomoc. Dobré je zeptat se na zaučení a pojištění."
+    },
+    {
+      "title": "Služby na bazaru knih",
+      "text": "Na každé dvě hodiny jsou potřeba čtyři lidé. Rozpis jsme zaplnili celý."
+    }
+  ],
+  "resolutions": [
+    {
+      "text": "Na jaře uspořádáme setkání studentů s místními organizacemi.",
+      "votesFor": 23,
+      "votesAgainst": 0,
+      "abstained": 2
+    }
+  ],
+  "tasks": [
+    {
+      "what": "Sestavit seznam organizací",
+      "who": "Klára",
+      "due": "2027-01-15"
+    },
+    {
+      "what": "Navrhnout termín setkání",
+      "who": "Jan",
+      "due": "2027-01-31"
+    }
+  ]
+}

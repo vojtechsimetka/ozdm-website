@@ -22,7 +22,7 @@ write_. V administraci zvol přihlášení tokenem a vlož ho. Token nikomu nepo
 - **Zápis má schvalování.** Uloží se jako koncept, pak ho pošleš ke schválení a na webu je až po
   zveřejnění.
 - **Neznáš čas?** Zapni „Čas ještě neznáme“. Neznáš den? Vyplň „Přibližné datum“.
-- **Ukázkový obsah** má na webu štítek „Ukázka“. Před spuštěním ho smaž nebo přepiš a štítek vypni.
+- **Ukázkový obsah** má na webu štítek „Ukázková data“. Před spuštěním ho smaž nebo přepiš a štítek vypni.
 - Akci, na kterou odkazuje zápis nebo reportáž, nemaž. Web by se nesestavil a zůstala by na něm
   předchozí verze.
 

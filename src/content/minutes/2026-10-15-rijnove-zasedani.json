@@ -1,0 +1,38 @@
+{
+  "sample": true,
+  "event": "2026-10-15-rijnove-zasedani",
+  "published": true,
+  "chairedBy": "Adéla Vzorová",
+  "recordedBy": "Klára Příkladná",
+  "attendeeCount": 27,
+  "guestCount": 0,
+  "points": [
+    {
+      "title": "Noví členové",
+      "text": "Přivítali jsme šest nových členů ze čtyř škol. Každý řekl, co by chtěl letos v Opavě změnit."
+    },
+    {
+      "title": "Volba vedení",
+      "text": "Předsedkyní je Adéla Vzorová, místopředsedou Jan Ukázkový a tajemnicí Klára Příkladná. Hlasovalo se tajně."
+    },
+    {
+      "title": "Plán na školní rok",
+      "text": "Chceme uspořádat osm zasedání, bazar knih, večer deskových her a jarní úklid."
+    }
+  ],
+  "resolutions": [
+    {
+      "text": "Schvalujeme plán akcí na školní rok 2026/2027.",
+      "votesFor": 26,
+      "votesAgainst": 0,
+      "abstained": 1
+    }
+  ],
+  "tasks": [
+    {
+      "what": "Zapsat termíny do kalendáře na webu",
+      "who": "Klára",
+      "due": "2026-10-25"
+    }
+  ]
+}

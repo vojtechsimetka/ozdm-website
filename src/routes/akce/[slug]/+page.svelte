@@ -5,6 +5,7 @@
   import Icon, { type IconName } from '#lib/components/icon.svelte'
   import Placeholder from '#lib/components/placeholder.svelte'
   import SampleBadge from '#lib/components/sample-badge.svelte'
+  import SampleNote from '#lib/components/sample-note.svelte'
   import Seo from '#lib/components/seo.svelte'
   import { KIND_LABELS, formatEventDate, formatEventWhen, isPast } from '#lib/events.ts'
   import externalLinks from '#lib/external-links.ts'
@@ -26,6 +27,7 @@
 </script>
 
 <Seo
+  sample={event.sample}
   title={event.title}
   description={event.summary ?? `${event.title}: ${formatEventDate(event)}, ${event.place}.`}
 />
@@ -45,6 +47,7 @@
         {#if event.sample}<SampleBadge />{/if}
       </div>
       <h1 class="h-page wrap-break-word">{event.title}</h1>
+      {#if event.sample}<SampleNote />{/if}
     </div>
 
     <aside

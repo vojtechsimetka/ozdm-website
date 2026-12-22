@@ -5,11 +5,23 @@
   "address": ["Středisko volného času Opava", "Jaselská 4, 746 01 Opava"],
   "people": [
     {
-      "name": "[JMÉNO]",
-      "role": "Předseda / předsedkyně"
+      "sample": true,
+      "name": "Adéla Vzorová",
+      "role": "Předsedkyně"
     },
     {
-      "name": "[JMÉNO]",
+      "sample": true,
+      "name": "Jan Ukázkový",
+      "role": "Místopředseda"
+    },
+    {
+      "sample": true,
+      "name": "Klára Příkladná",
+      "role": "Tajemnice"
+    },
+    {
+      "sample": true,
+      "name": "Martin Vymyšlený",
       "role": "Koordinátor ze Střediska volného času"
     }
   ],

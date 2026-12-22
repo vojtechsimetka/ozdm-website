@@ -1,13 +1,16 @@
 {
   "sample": true,
   "kind": "zasedani",
-  "title": "Prosincové zasedání: [TÉMA]",
+  "title": "Prosincové zasedání: Dobrovolnictví",
   "start": "2026-12-03T08:00",
-  "timeUnknown": true,
+  "end": "2026-12-03T12:30",
   "place": "Zasedací místnost rady města, Hláska, Horní náměstí 69",
   "audience": "Členové OZDM a každý od 13 do 26 let, kdo se chce přijít podívat",
-  "summary": "[TÉMA A HOSTÉ ZASEDÁNÍ]",
-  "program": ["[BOD PROGRAMU]", "[BOD PROGRAMU]", "[BOD PROGRAMU]"],
-  "guests": "[JMÉNA HOSTŮ A JEDNA VĚTA O KAŽDÉM]",
-  "directions": "Vchod z Horního náměstí. [UPŘESNIT, KUDY DO ZASEDAČKY]"
+  "summary": "Kde se dá v Opavě pomáhat a kolik času to zabere.",
+  "program": [
+    "Zkušenosti dobrovolníků",
+    "Jak začít a na co se ptát",
+    "Rozdělení služeb na bazaru knih"
+  ],
+  "guests": "Koordinátorka dobrovolníků a dva studenti, kteří pomáhají pravidelně."
 }

@@ -1,0 +1,43 @@
+{
+  "sample": true,
+  "event": "2026-05-21-kvetnove-zasedani",
+  "published": true,
+  "chairedBy": "Adéla Vzorová",
+  "recordedBy": "Klára Příkladná",
+  "attendeeCount": 23,
+  "guestCount": 1,
+  "points": [
+    {
+      "title": "Výsledky dotazníku",
+      "text": "Odpovědělo 148 studentů. Nejvíc jim vadí plné ranní autobusy a málo stojanů na kola u škol."
+    },
+    {
+      "title": "Beseda o dopravě",
+      "text": "Host popsal, jak vzniká jízdní řád a proč nejde změnit ze dne na den. Podnět má větší šanci, když je v něm konkrétní linka, čas a zastávka."
+    },
+    {
+      "title": "Tři místa k řešení",
+      "text": "Hlasováním jsme vybrali jeden přechod, jednu zastávku a jednu školu bez stojanů na kola."
+    }
+  ],
+  "resolutions": [
+    {
+      "text": "Podnět ke třem vybraným místům pošleme městu do konce června.",
+      "votesFor": 21,
+      "votesAgainst": 1,
+      "abstained": 1
+    }
+  ],
+  "tasks": [
+    {
+      "what": "Doplnit k místům fotky a popis",
+      "who": "Jan",
+      "due": "2026-06-05"
+    },
+    {
+      "what": "Napsat podnět",
+      "who": "Adéla",
+      "due": "2026-06-15"
+    }
+  ]
+}

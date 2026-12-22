@@ -2,7 +2,11 @@
   "sample": true,
   "kind": "akce",
   "title": "Maraton psaní dopisů",
-  "start": "2026-12-10T09:00",
-  "timeUnknown": true,
-  "place": "[MÍSTO]"
+  "start": "2026-12-10T14:00",
+  "end": "2026-12-10T18:00",
+  "place": "Středisko volného času, Jaselská 4",
+  "audience": "Kdokoli, stačí přijít na půl hodiny",
+  "summary": "Píšeme dopisy na podporu lidí, kterým někdo upírá práva.",
+  "program": ["Krátké představení příběhů", "Psaní dopisů", "Čaj a cukroví"],
+  "directions": "Přesné místo srazu pošleme přihlášeným den předem."
 }

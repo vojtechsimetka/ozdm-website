@@ -104,7 +104,7 @@ collections:
         widget: boolean
         required: false
         default: false
-        hint: Na webu dostane štítek „Ukázka“. U skutečného obsahu nech vypnuté.
+        hint: Na webu dostane štítek „Ukázková data“. U skutečného obsahu nech vypnuté.
 
   - name: news
     label: Co se dělo
@@ -277,6 +277,7 @@ singletons:
           - { name: name, label: Jméno, widget: string }
           - { name: role, label: Funkce, widget: string }
           - { name: photo, label: Portrét, widget: image, required: false }
+          - *sample
       - name: timeline
         label: Časová osa „Odkud jdeme“
         label_singular: Rok

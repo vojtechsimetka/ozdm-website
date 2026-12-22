@@ -2,38 +2,48 @@
   "sample": true,
   "event": "2026-03-26-breznove-zasedani",
   "published": true,
-  "chairedBy": "[JMÉNO]",
-  "recordedBy": "[JMÉNO]",
+  "chairedBy": "Adéla Vzorová",
+  "recordedBy": "Klára Příkladná",
+  "attendeeCount": 24,
+  "guestCount": 2,
   "points": [
     {
-      "title": "[NÁZEV BODU]",
-      "text": "[DVĚ AŽ TŘI VĚTY: CO ZAZNĚLO A K ČEMU JSME DOŠLI]"
+      "title": "Co pro nás znamená Evropa",
+      "text": "Ve skupinách jsme psali, kde se s Evropskou unií potkáváme každý den. Nejčastěji zaznělo cestování, studium v zahraničí a opravené budovy ve městě."
     },
     {
-      "title": "[NÁZEV BODU]",
-      "text": "[DVĚ AŽ TŘI VĚTY: CO ZAZNĚLO A K ČEMU JSME DOŠLI]"
+      "title": "Studium a dobrovolnictví v zahraničí",
+      "text": "Hosté vysvětlili, jak se přihlásit na výměnný pobyt a kolik času zabere příprava. Většina z nás nevěděla, že jde vyjet i na pár týdnů."
     },
     {
-      "title": "[NÁZEV BODU]",
-      "text": "[DVĚ AŽ TŘI VĚTY: CO ZAZNĚLO A K ČEMU JSME DOŠLI]"
+      "title": "Simulace vyjednávání",
+      "text": "Rozdělili jsme se na státy a hledali společné pravidlo pro mobily ve školách. Dohoda trvala čtyřicet minut a nikdo nedostal všechno, co chtěl."
     }
   ],
   "resolutions": [
     {
-      "text": "[USNESENÍ]"
+      "text": "Na webu zveřejníme přehled možností, jak vyjet do zahraničí.",
+      "votesFor": 22,
+      "votesAgainst": 0,
+      "abstained": 2
     },
     {
-      "text": "[USNESENÍ]"
+      "text": "Simulaci zopakujeme pro školní parlamenty.",
+      "votesFor": 18,
+      "votesAgainst": 2,
+      "abstained": 4
     }
   ],
   "tasks": [
     {
-      "what": "[ÚKOL]",
-      "who": "[KDO]"
+      "what": "Sepsat přehled výměnných pobytů",
+      "who": "Adéla",
+      "due": "2026-04-15"
     },
     {
-      "what": "[ÚKOL]",
-      "who": "[KDO]"
+      "what": "Oslovit tři školní parlamenty",
+      "who": "Jan",
+      "due": "2026-04-20"
     }
   ]
 }
