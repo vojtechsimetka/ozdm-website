@@ -23,6 +23,7 @@ write_. V administraci zvol přihlášení tokenem a vlož ho. Token nikomu nepo
   zveřejnění.
 - **Neznáš čas?** Zapni „Čas ještě neznáme“. Neznáš den? Vyplň „Přibližné datum“.
 - **Ukázkový obsah** má na webu štítek „Ukázková data“. Před spuštěním ho smaž nebo přepiš a štítek vypni.
+- **Úvodní okno** s upozorněním na ukázkový web se vypíná v Nastavení webu („Ukázkový web“).
 - Akci, na kterou odkazuje zápis nebo reportáž, nemaž. Web by se nesestavil a zůstala by na něm
   předchozí verze.
 

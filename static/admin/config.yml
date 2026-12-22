@@ -260,6 +260,12 @@ singletons:
     file: src/content/settings.json
     format: json
     fields:
+      - name: demo
+        label: Ukázkový web
+        widget: boolean
+        required: false
+        default: false
+        hint: Při příchodu ukáže okno, že informace na webu jsou jen pro ukázku. Před spuštěním vypni.
       - { name: email, label: E-mail, widget: string }
       - { name: instagram, label: Adresa Instagramu, widget: string }
       - { name: facebook, label: Adresa Facebooku, widget: string }

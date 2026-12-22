@@ -9,7 +9,7 @@
   let { data } = $props()
 
   let picked = $state<string>()
-  let active = $derived(picked ?? data.groups.at(0)?.id)
+  let active = $derived(picked ?? data.groups.at(0)?.year)
 </script>
 
 <Seo
@@ -28,21 +28,21 @@
       <p>První zápis připravujeme.</p>
     {:else}
       <nav aria-label="Roky" class="flex flex-wrap gap-2 pt-1 desk:pt-0">
-        {#each data.groups as { id, chip } (id)}
+        {#each data.groups as { year } (year)}
           <a
-            href="#{id}"
-            onclick={() => (picked = id)}
-            class="chip {active === id ? 'border-ink bg-ink text-white' : 'border-line bg-white'}"
+            href="#rok-{year}"
+            onclick={() => (picked = year)}
+            class="chip {active === year ? 'border-ink bg-ink text-white' : 'border-line bg-white'}"
           >
-            {chip}
+            {year}
           </a>
         {/each}
       </nav>
     {/if}
-    {#each data.groups as { id, title, records } (id)}
-      <section {id} class="flex scroll-mt-4 flex-col gap-3 pt-3 desk:gap-5">
+    {#each data.groups as { year, records } (year)}
+      <section id="rok-{year}" class="flex scroll-mt-4 flex-col gap-3 pt-3 desk:gap-5">
         <h2 class="font-display text-[22px] leading-[1.15] font-extrabold desk:text-[32px]">
-          {title}
+          {year}
         </h2>
         <ul>
           {#each records as { slug, date, topic, legacyPdf, sample } (slug)}

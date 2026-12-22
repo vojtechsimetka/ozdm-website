@@ -99,6 +99,7 @@ export const minutesSchema = z
   )
 
 export const settingsSchema = z.object({
+  demo: z.boolean().default(false),
   email: z.email(),
   instagram: z.url(),
   facebook: z.url(),

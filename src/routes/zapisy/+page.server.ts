@@ -10,18 +10,12 @@ export function load() {
     date: formatEventDate(meeting),
     topic: meetingTopic(meeting.title),
   }))
-  const current = records.filter(({ legacyPdf }) => legacyPdf === undefined)
-  const archive = records.filter(({ legacyPdf }) => legacyPdf !== undefined)
-  const years = [...new Set(current.map(({ year }) => year))]
+  // The minutes come newest first, so the years do too
+  const years = [...new Set(records.map(({ year }) => year))]
   return {
-    groups: [
-      ...years.map((year) => ({
-        id: `rok-${year}`,
-        chip: year,
-        title: year,
-        records: current.filter((record) => record.year === year),
-      })),
-      { id: 'archiv', chip: 'Starší', title: 'Archiv', records: archive },
-    ].filter(({ records }) => records.length > 0),
+    groups: years.map((year) => ({
+      year,
+      records: records.filter((record) => record.year === year),
+    })),
   }
 }

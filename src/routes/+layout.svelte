@@ -1,6 +1,7 @@
 <script lang="ts">
   import bricolage from '#lib/assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2'
   import inter from '#lib/assets/fonts/inter-latin-wght-normal.woff2'
+  import DemoDialog from '#lib/components/demo-dialog.svelte'
   import SiteFooter from '#lib/components/site-footer.svelte'
   import SiteHeader from '#lib/components/site-header.svelte'
   import { nextMeeting } from '#lib/events.ts'
@@ -19,6 +20,8 @@
     <link rel="preload" href={font} as="font" type="font/woff2" crossorigin="anonymous" />
   {/each}
 </svelte:head>
+
+{#if data.demo}<DemoDialog />{/if}
 
 <div class="flex min-h-dvh flex-col">
   <SiteHeader {meeting} contacts={data.contacts} />
